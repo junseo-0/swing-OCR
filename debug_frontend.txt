@@ -1,0 +1,5 @@
+CMD: cd frontend && npm run build
+STDOUT:
+None
+STDERR:
+

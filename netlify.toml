@@ -1,0 +1,19 @@
+[build]
+  command = "npm run build"
+  publish = "frontend/dist"
+  functions = "netlify/functions"
+
+[context.production]
+  environment = { PYTHON_VERSION = "3.9" }
+
+# Redirect API calls to the function
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+
+# Handle SPA routing (React Router) - catch all for frontend
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

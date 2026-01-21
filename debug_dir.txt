@@ -1,0 +1,21 @@
+CMD: dir
+STDOUT:
+ C 드라이브의 볼륨에는 이름이 없습니다.
+ 볼륨 일련 번호: 7038-FAF7
+
+ c:\Users\sbpar\Desktop\swing_OCR 디렉터리
+
+2026-01-21  오전 11:44    <DIR>          .
+2026-01-21  오전 09:33    <DIR>          ..
+2026-01-20  오후 04:46    <DIR>          backend
+2026-01-21  오전 11:44                 0 debug_dir.txt
+2026-01-21  오전 11:43               592 debug_script.py
+2026-01-20  오후 02:02    <DIR>          frontend
+2026-01-21  오전 11:33               178 run_backend.bat
+2026-01-21  오전 11:33                44 run_frontend.bat
+2026-01-21  오전 11:14            23,044 sample.html
+               5개 파일              23,858 바이트
+               4개 디렉터리  242,187,243,520 바이트 남음
+
+STDERR:
+
